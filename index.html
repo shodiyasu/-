@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доска объявлений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Простая доска объявлений</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Подать объявление</h2>
+            <form id="ad-form">
+                <input type="text" id="title" placeholder="Заголовок" required>
+                <textarea id="text" placeholder="Текст объявления" required></textarea>
+                <input type="number" id="price" placeholder="Цена (₽)" required>
+                <input type="text" id="contact" placeholder="Ваш контакт (email/тел)" required>
+                <button type="submit">Опубликовать</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="ads-container" id="ads-list">
+            <h2>Актуальные объявления</h2>
+            <div class="ad-card">
+                <h3>Пример: Велосипед</h3>
+                <p>Почти новый, катался один сезон.</p>
+                <p><strong>Цена:</strong> 15 000 ₽</p>
+                <p><strong>Контакт:</strong> @ivan_bike</p>
+            </div>
+        </section>
+    </main>
+<script src="script.js"></script>
+
+</body>
+</html>
